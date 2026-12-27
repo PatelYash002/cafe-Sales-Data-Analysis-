@@ -220,7 +220,7 @@ jupyter notebook
 Open `cafe_sales_analysis.ipynb` and select **Run All Cells** to reproduce the cleaned dataset and all four charts.
 
 ---
-🎥 **Demo Video:** [Watch 5–10 Min Walkthrough]([PASTE_YOUR_VIDEO_LINK_HERE])
+🎥 **Demo Video:** [Watch 5–10 Min Walkthrough](https://drive.google.com/drive/folders/1AUeCw-ijpJFL5HbJymoWLWbfn3ng7mq0?usp=sharing)
 ---
 ## 👨‍💻 Author
 
